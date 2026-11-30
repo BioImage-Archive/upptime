@@ -59,11 +59,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.ebi.ac.uk.ico",
     "slug": "s-biad-531",
     "status": "down",
-    "uptime": "99.30%",
-    "uptimeDay": "99.88%",
-    "uptimeWeek": "99.98%",
-    "uptimeMonth": "99.54%",
-    "uptimeYear": "97.60%",
+    "uptime": "99.29%",
+    "uptimeDay": "94.46%",
+    "uptimeWeek": "99.21%",
+    "uptimeMonth": "99.36%",
+    "uptimeYear": "97.58%",
     "time": 2470,
     "timeDay": 0,
     "timeWeek": 6289,
@@ -117,7 +117,7 @@
       "2026-08-21": 29,
       "2026-09-21": 201,
       "2026-11-01": 199,
-      "2026-11-30": 2
+      "2026-11-30": 80
     }
   },
   {
@@ -127,10 +127,10 @@
     "slug": "s-biad-531-tfer-http",
     "status": "down",
     "uptime": "99.66%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.52%",
+    "uptimeDay": "94.56%",
+    "uptimeWeek": "99.22%",
+    "uptimeMonth": "99.82%",
+    "uptimeYear": "99.50%",
     "time": 676,
     "timeDay": 0,
     "timeWeek": 3809,
@@ -156,7 +156,7 @@
       "2026-08-05": 328,
       "2026-08-13": 67,
       "2026-09-21": 201,
-      "2026-11-30": 0
+      "2026-11-30": 78
     }
   }
 ]
